@@ -98,7 +98,7 @@ Each guardrail should be developed as an independent component with a standardiz
 
 The implementation can change without requiring changes to consuming applications.
 
-For example, if your evaluation establishes that another local model performs better than Qwen3-8B for client confidentiality detection, you replace the provider rather than redesigning the guardrails framework.
+For example, if evaluation establishes that another local model performs better than Qwen3-8B for client confidentiality detection, you replace the provider rather than redesigning the guardrails framework.
 
 ### Privacy assurance measurements within output rails
 
@@ -395,7 +395,7 @@ Qualify RIME against known re-identification scenarios, combinations of quasi-id
 
 ## 8. Recommended deployment architecture
 
-For your Azure and Databricks environment, I would support two consumption patterns.
+For Azure and Databricks environment, I would support two consumption patterns.
 
 ### Batch processing
 
@@ -472,7 +472,7 @@ The framework would consist of seven core components:
 6. Observability Framework — Monitors effectiveness and compliance.
 7. Privacy Assurance Engine (RIME) — Core output rail for deterministic re-identification risk measurement, mitigation recommendations, reassessment and release verification.
 
-The most important architectural decision is that NeMo IORails should be a pluggable provider within your reusable guardrails framework, not the foundation of the entire framework.
+The most important architectural decision is that NeMo IORails should be a pluggable provider within reusable guardrails framework, not the foundation of the entire framework.
 
 That way, Enterprise AI owns its security policies, evaluation standards and enforcement mechanisms independently of the underlying AI models and guardrail technologies.
 
