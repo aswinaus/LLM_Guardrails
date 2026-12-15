@@ -1,4 +1,4 @@
-# LLM_Guardrails
+# LLM_Guardrails Reusable Framework
 Rather than implementing guardrails separately for every LLM, Agent or document processing workflows  you can build a centralized, reusable, model-agnostic guardrails.
 
 <img width="1748" height="822" alt="image" src="https://github.com/user-attachments/assets/7d5f51ae-e03c-4d2b-a7d2-03b56d86239c" />
